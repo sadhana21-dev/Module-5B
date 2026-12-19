@@ -12,7 +12,8 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 
 ## 🧾 Program
 
-<img width="13" height="2" alt="image" src="https://github.com/user-attachments/assets/5361a486-fe83-49b3-955c-c922d305157d" />
+<img width="636" height="658" alt="image" src="https://github.com/user-attachments/assets/493ffe22-3650-4776-ac47-75785e2e1c59" />
+<img width="645" height="558" alt="image" src="https://github.com/user-attachments/assets/97f5a56f-c11a-4efa-9ae4-e33c4165abc7" />
 
 
 ## Output
