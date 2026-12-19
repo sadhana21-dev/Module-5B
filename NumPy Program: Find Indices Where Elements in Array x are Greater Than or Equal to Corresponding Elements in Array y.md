@@ -14,8 +14,11 @@ To write a Python program using **NumPy** that finds the indices where elements 
 
 ## 🧾 Program
 
-Add code here
+<img width="711" height="662" alt="image" src="https://github.com/user-attachments/assets/76ced804-e2e1-4ad2-afa9-890fabc61e06" />
 
-## Output
+
+## Output <img width="432" height="285" alt="image" src="https://github.com/user-attachments/assets/cdff2a54-5ff6-4d3c-86f6-46c55c7a4c58" />
+
 
 ## Result
+Thus, the Python program using NumPy to find the indices where elements in array x are greater than or equal to their corresponding elements in array y was successfully written and executed.
